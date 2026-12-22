@@ -1,0 +1,691 @@
+﻿Recipe_ID,Ingredient,Quantity,Unit,Optional,Notes
+IJ001,Paneer,250,g,No,Cubed
+IJ001,Capsicum,2,pc,No,Diced
+IJ001,Tomatoes,4,pc,No,Chopped
+IJ001,Cashews,15,pc,No,Soaked 20 min
+IJ001,Oil,2,tbsp,No,
+IJ001,Cumin seeds,1,tsp,No,
+IJ001,Kashmiri chilli powder,1,tsp,No,
+IJ001,Coriander powder,2,tsp,No,
+IJ001,Garam masala,0.5,tsp,No,
+IJ001,Salt,1,tsp,No,
+IJ001,Fresh coriander,2,tbsp,No,Chopped
+IJ002,Paneer,200,g,No,Cubed
+IJ002,Green peas,1,cup,No,
+IJ002,Tomatoes,4,pc,No,
+IJ002,Cashews,12,pc,No,Soaked
+IJ002,Ghee,2,tbsp,No,
+IJ002,Cumin seeds,1,tsp,No,
+IJ002,Asafoetida,1,pinch,No,
+IJ002,Coriander powder,2,tsp,No,
+IJ002,Red chilli powder,1,tsp,No,
+IJ002,Turmeric powder,0.5,tsp,Yes,Omit if your household avoids dried rhizomes
+IJ002,Salt,1,tsp,No,
+IJ003,Paneer,300,g,No,Cubed
+IJ003,Tomatoes,6,pc,No,Ripe
+IJ003,Cashews,20,pc,No,
+IJ003,Butter,2,tbsp,No,
+IJ003,Fresh cream,3,tbsp,No,
+IJ003,Green cardamom,4,pc,No,
+IJ003,Cloves,2,pc,No,
+IJ003,Kashmiri chilli powder,1,tsp,No,
+IJ003,Kasuri methi,1,tsp,No,Crushed
+IJ003,Sugar,1,tsp,No,
+IJ003,Salt,1,tsp,No,
+IJ004,Spinach,500,g,No,Washed leaf by leaf
+IJ004,Paneer,200,g,No,Cubed
+IJ004,Tomatoes,2,pc,No,Chopped
+IJ004,Green chilli,1,pc,No,
+IJ004,Ghee,2,tbsp,No,
+IJ004,Cumin seeds,1,tsp,No,
+IJ004,Asafoetida,1,pinch,No,
+IJ004,Garam masala,0.5,tsp,No,
+IJ004,Salt,1,tsp,No,
+IJ004,Fresh cream,2,tbsp,Yes,
+IJ005,Raw bananas,4,pc,No,
+IJ005,Fenugreek leaves,2,cup,No,Chopped
+IJ005,Oil,2,tbsp,No,
+IJ005,Cumin seeds,1,tsp,No,
+IJ005,Asafoetida,1,pinch,No,
+IJ005,Red chilli powder,1,tsp,No,
+IJ005,Coriander powder,2,tsp,No,
+IJ005,Sugar,1,tsp,No,
+IJ005,Lemon juice,1,tbsp,No,
+IJ005,Salt,1,tsp,No,
+IJ006,Tomatoes,6,pc,No,Chopped
+IJ006,Thick sev,1,cup,No,Check it is made without garlic
+IJ006,Oil,2,tbsp,No,
+IJ006,Mustard seeds,0.5,tsp,No,
+IJ006,Cumin seeds,0.5,tsp,No,
+IJ006,Asafoetida,1,pinch,No,
+IJ006,Red chilli powder,1,tsp,No,
+IJ006,Coriander-cumin powder,2,tsp,No,
+IJ006,Jaggery,1,tbsp,No,
+IJ006,Salt,0.75,tsp,No,
+IJ007,Curd,1.5,cup,No,
+IJ007,Gram flour,3,tbsp,No,Added only after the curd boils
+IJ007,Water,3,cup,No,
+IJ007,Ghee,1,tbsp,No,
+IJ007,Cumin seeds,1,tsp,No,
+IJ007,Cloves,2,pc,No,
+IJ007,Cinnamon stick,1,pc,No,
+IJ007,Asafoetida,1,pinch,No,
+IJ007,Curry leaves,8,pc,No,
+IJ007,Green chilli,1,pc,No,Slit
+IJ007,Jaggery,1.5,tbsp,No,
+IJ007,Salt,1,tsp,No,
+IJ008,Gram flour,1.5,cup,No,
+IJ008,Water,1,cup,No,
+IJ008,Lemon juice,1,tbsp,No,
+IJ008,Sugar,1,tbsp,No,
+IJ008,Salt,1,tsp,No,
+IJ008,Fruit salt (Eno),1,tsp,No,
+IJ008,Oil,2,tbsp,No,
+IJ008,Mustard seeds,1,tsp,No,
+IJ008,Green chillies,2,pc,No,Slit
+IJ008,Curry leaves,10,pc,No,
+IJ008,Fresh coriander,2,tbsp,No,
+IJ009,Whole wheat flour,2,cup,No,
+IJ009,Fenugreek leaves,1,cup,No,Chopped
+IJ009,Curd,0.5,cup,No,
+IJ009,Red chilli powder,1,tsp,No,
+IJ009,Coriander-cumin powder,1,tsp,No,
+IJ009,Turmeric powder,0.5,tsp,Yes,Omit if your household avoids dried rhizomes
+IJ009,Sesame seeds,1,tsp,No,
+IJ009,Salt,1,tsp,No,
+IJ009,Oil,4,tbsp,No,
+IJ010,Gram flour,1,cup,No,Added to the dough only
+IJ010,Curd,1.5,cup,No,
+IJ010,Ghee,3,tbsp,No,
+IJ010,Ajwain,1,tsp,No,
+IJ010,Cumin seeds,1,tsp,No,
+IJ010,Asafoetida,1,pinch,No,
+IJ010,Red chilli powder,2,tsp,No,
+IJ010,Coriander powder,2,tsp,No,
+IJ010,Turmeric powder,0.5,tsp,Yes,Omit if your household avoids dried rhizomes
+IJ010,Salt,1.5,tsp,No,
+IJ011,Whole wheat flour,2,cup,No,Coarse
+IJ011,Semolina,0.25,cup,No,
+IJ011,Ghee,8,tbsp,No,
+IJ011,Ajwain,0.5,tsp,No,
+IJ011,Toor dal,0.5,cup,No,
+IJ011,Moong dal,0.25,cup,No,
+IJ011,Chana dal,0.25,cup,No,
+IJ011,Tomatoes,2,pc,No,
+IJ011,Cumin seeds,1,tsp,No,
+IJ011,Asafoetida,1,pinch,No,
+IJ011,Red chilli powder,1,tsp,No,
+IJ011,Salt,2,tsp,No,
+IJ012,Urad papad,4,pc,No,Check it is free of garlic
+IJ012,Curd,1,cup,No,
+IJ012,Ghee,2,tbsp,No,
+IJ012,Cumin seeds,1,tsp,No,
+IJ012,Asafoetida,1,pinch,No,
+IJ012,Red chilli powder,1,tsp,No,
+IJ012,Coriander powder,1,tsp,No,
+IJ012,Salt,0.5,tsp,No,
+IJ013,Rice,1.5,cup,No,
+IJ013,Lemon juice,3,tbsp,No,
+IJ013,Oil,2,tbsp,No,
+IJ013,Mustard seeds,1,tsp,No,
+IJ013,Chana dal,1,tbsp,No,
+IJ013,Urad dal,1,tsp,No,
+IJ013,Peanuts,3,tbsp,No,
+IJ013,Green chillies,2,pc,No,
+IJ013,Curry leaves,12,pc,No,
+IJ013,Asafoetida,1,pinch,No,
+IJ013,Turmeric powder,0.5,tsp,Yes,Omit if your household avoids dried rhizomes
+IJ013,Salt,1,tsp,No,
+IJ014,Semolina,1,cup,No,
+IJ014,Water,2.5,cup,No,
+IJ014,Green peas,0.5,cup,No,
+IJ014,Capsicum,1,pc,No,Finely diced
+IJ014,Ghee,2,tbsp,No,
+IJ014,Mustard seeds,1,tsp,No,
+IJ014,Urad dal,1,tsp,No,
+IJ014,Cashews,10,pc,No,
+IJ014,Curry leaves,10,pc,No,
+IJ014,Green chillies,2,pc,No,
+IJ014,Salt,1,tsp,No,
+IJ014,Lemon juice,1,tbsp,No,
+IJ015,Toor dal,0.25,cup,No,
+IJ015,Tomatoes,4,pc,No,
+IJ015,Tamarind pulp,1,tbsp,No,
+IJ015,Black peppercorns,1,tsp,No,
+IJ015,Cumin seeds,1,tsp,No,
+IJ015,Ghee,1,tbsp,No,
+IJ015,Mustard seeds,0.5,tsp,No,
+IJ015,Asafoetida,1,pinch,No,
+IJ015,Curry leaves,10,pc,No,
+IJ015,Salt,1,tsp,No,
+IJ015,Fresh coriander,2,tbsp,No,
+IJ016,Sabudana (tapioca pearls),1.5,cup,No,Soaked 4-5 hours
+IJ016,Peanuts,0.75,cup,No,Roasted and crushed
+IJ016,Raw banana,1,pc,No,Boiled and diced
+IJ016,Ghee,2,tbsp,No,
+IJ016,Cumin seeds,1,tsp,No,
+IJ016,Green chillies,2,pc,No,
+IJ016,Sugar,1,tsp,No,
+IJ016,Rock salt,1,tsp,No,
+IJ016,Lemon juice,1,tbsp,No,
+IJ017,Fresh coriander,3,cup,No,Washed and chopped
+IJ017,Gram flour,1,cup,No,
+IJ017,Rice flour,2,tbsp,No,
+IJ017,Red chilli powder,1,tsp,No,
+IJ017,Cumin seeds,1,tsp,No,
+IJ017,Sesame seeds,1,tbsp,No,
+IJ017,Asafoetida,1,pinch,No,
+IJ017,Salt,1,tsp,No,
+IJ017,Oil,3,tbsp,No,
+IJ018,Raw bananas,3,pc,No,Boiled
+IJ018,Green peas,1,cup,No,Boiled
+IJ018,Bottle gourd,1,cup,No,Diced and boiled
+IJ018,Capsicum,2,pc,No,Finely chopped
+IJ018,Tomatoes,5,pc,No,Chopped
+IJ018,Butter,4,tbsp,No,
+IJ018,Pav bhaji masala,2,tbsp,No,Check label for onion and garlic
+IJ018,Kashmiri chilli powder,1,tsp,No,
+IJ018,Salt,1.5,tsp,No,
+IJ018,Pav,8,pc,No,Egg-free and preferably yeast-free
+IJ018,Lemon,1,pc,No,
+IJ019,Yellow moong dal,1,cup,No,Soaked 3 hours
+IJ019,Paneer,100,g,No,Grated
+IJ019,Green chillies,2,pc,No,
+IJ019,Cumin seeds,1,tsp,No,
+IJ019,Asafoetida,1,pinch,No,
+IJ019,Fresh coriander,2,tbsp,No,
+IJ019,Salt,1,tsp,No,
+IJ019,Oil,3,tbsp,No,
+IJ020,Basmati rice,1.5,cup,No,Soaked 20 min
+IJ020,Green peas,0.5,cup,No,
+IJ020,French beans,0.5,cup,No,Chopped
+IJ020,Capsicum,1,pc,No,Diced
+IJ020,Ghee,2,tbsp,No,
+IJ020,Cumin seeds,1,tsp,No,
+IJ020,Bay leaf,1,pc,No,
+IJ020,Cloves,3,pc,No,
+IJ020,Cinnamon stick,1,pc,No,
+IJ020,Green cardamom,3,pc,No,
+IJ020,Salt,1.5,tsp,No,
+IJ020,Water,2.75,cup,No,
+IJ021,Chickpeas,1.5,cup,No,Cooked
+IJ021,Tahini,0.25,cup,No,
+IJ021,Lemon juice,3,tbsp,No,
+IJ021,Cumin powder,0.5,tsp,No,
+IJ021,Olive oil,3,tbsp,No,
+IJ021,Ice water,4,tbsp,No,
+IJ021,Salt,0.75,tsp,No,
+IJ021,Paprika,0.5,tsp,No,
+IJ022,Dried chickpeas,1,cup,No,"Soaked overnight, not boiled"
+IJ022,Parsley,1,cup,No,
+IJ022,Fresh coriander,0.5,cup,No,
+IJ022,Green chillies,2,pc,No,
+IJ022,Cumin powder,1,tsp,No,
+IJ022,Coriander powder,1,tsp,No,
+IJ022,Baking powder,0.5,tsp,No,
+IJ022,Salt,1,tsp,No,
+IJ022,Olive oil,3,tbsp,No,
+IJ023,Fine bulgur,0.5,cup,No,
+IJ023,Parsley,2,cup,No,Finely chopped
+IJ023,Mint leaves,0.5,cup,No,
+IJ023,Tomatoes,3,pc,No,Diced
+IJ023,Cucumber,1,pc,No,Diced
+IJ023,Lemon juice,3,tbsp,No,
+IJ023,Olive oil,3,tbsp,No,
+IJ023,Salt,0.75,tsp,No,
+IJ024,Tomatoes,3,pc,No,Wedged
+IJ024,Cucumbers,2,pc,No,Sliced
+IJ024,Capsicum,1,pc,No,Sliced
+IJ024,Feta,150,g,No,Vegetarian rennet
+IJ024,Black olives,16,pc,No,"Brine-cured, not in vinegar"
+IJ024,Olive oil,4,tbsp,No,
+IJ024,Lemon juice,1,tbsp,No,
+IJ024,Dried oregano,1,tsp,No,
+IJ024,Salt,0.5,tsp,No,
+IJ025,Spinach,400,g,No,
+IJ025,Feta,150,g,No,Vegetarian rennet
+IJ025,Paneer,50,g,No,Crumbled
+IJ025,Filo sheets,8,pc,No,Egg-free
+IJ025,Butter,60,g,No,Melted
+IJ025,Black pepper,0.5,tsp,No,
+IJ025,Nutmeg,1,pinch,No,
+IJ025,Salt,0.25,tsp,No,
+IJ026,Capsicums,4,pc,No,Large
+IJ026,Cooked rice,1,cup,No,
+IJ026,Tomatoes,3,pc,No,Chopped
+IJ026,Pine nuts,2,tbsp,No,
+IJ026,Raisins,2,tbsp,No,
+IJ026,Mint,2,tbsp,No,Chopped
+IJ026,Parsley,2,tbsp,No,Chopped
+IJ026,Cinnamon powder,0.5,tsp,No,
+IJ026,Olive oil,3,tbsp,No,
+IJ026,Salt,1,tsp,No,
+IJ027,Zucchini,3,pc,No,Grated
+IJ027,Rice flour,4,tbsp,No,
+IJ027,Semolina,3,tbsp,No,
+IJ027,Feta,80,g,No,Vegetarian rennet
+IJ027,Mint,2,tbsp,No,Chopped
+IJ027,Black pepper,0.5,tsp,No,
+IJ027,Salt,0.5,tsp,No,
+IJ027,Olive oil,3,tbsp,No,
+IJ027,Thick curd,1,cup,No,
+IJ027,Cumin powder,1,pinch,No,
+IJ028,Red capsicums,3,pc,No,
+IJ028,Walnuts,0.75,cup,No,Toasted
+IJ028,Breadcrumbs,3,tbsp,No,Egg-free
+IJ028,Pomegranate molasses,1,tbsp,No,
+IJ028,Lemon juice,1,tbsp,No,
+IJ028,Chilli flakes,1,tsp,No,
+IJ028,Cumin powder,0.5,tsp,No,
+IJ028,Olive oil,3,tbsp,No,
+IJ028,Salt,0.5,tsp,No,
+IJ029,Plain flour,2,cup,No,
+IJ029,Baking powder,1,tsp,No,
+IJ029,Baking soda,0.5,tsp,No,
+IJ029,Curd,0.5,cup,No,
+IJ029,Olive oil,3,tbsp,No,
+IJ029,Tomatoes,5,pc,No,
+IJ029,Dried oregano,1,tsp,No,
+IJ029,Sugar,1,tsp,No,
+IJ029,Mozzarella,200,g,No,Vegetarian rennet
+IJ029,Basil leaves,15,pc,No,
+IJ029,Salt,1,tsp,No,
+IJ030,Penne,300,g,No,Egg-free
+IJ030,Tomatoes,6,pc,No,Ripe
+IJ030,Olive oil,3,tbsp,No,
+IJ030,Chilli flakes,1.5,tsp,No,
+IJ030,Asafoetida,1,pinch,No,
+IJ030,Basil leaves,12,pc,No,
+IJ030,Sugar,0.5,tsp,No,
+IJ030,Salt,1.5,tsp,No,
+IJ031,Penne,300,g,No,Egg-free
+IJ031,Butter,2,tbsp,No,
+IJ031,Plain flour,2,tbsp,No,
+IJ031,Milk,2.5,cup,No,
+IJ031,Sweet corn,1,cup,No,
+IJ031,Capsicums,2,pc,No,Mixed colours
+IJ031,Cheese,60,g,No,Vegetarian rennet
+IJ031,Mixed Italian herbs,1,tsp,No,Garlic-free
+IJ031,Black pepper,0.5,tsp,No,
+IJ031,Salt,1.25,tsp,No,
+IJ032,Spaghetti,300,g,No,Egg-free
+IJ032,Basil leaves,2,cup,No,
+IJ032,Walnuts,0.3,cup,No,
+IJ032,Hard cheese,50,g,No,Vegetarian rennet
+IJ032,Olive oil,0.3,cup,No,
+IJ032,Lemon juice,1,tbsp,No,
+IJ032,Cherry tomatoes,12,pc,No,Halved
+IJ032,Salt,1.25,tsp,No,
+IJ033,Arborio rice,1.5,cup,No,
+IJ033,Green peas,1.5,cup,No,
+IJ033,Water,5,cup,No,Kept hot
+IJ033,Celery stalks,2,pc,No,Finely chopped
+IJ033,Butter,2,tbsp,No,
+IJ033,Olive oil,2,tbsp,No,
+IJ033,Hard cheese,50,g,No,Vegetarian rennet
+IJ033,Mint,2,tbsp,No,Chopped
+IJ033,Lemon juice,1,tbsp,No,
+IJ033,Black pepper,0.5,tsp,No,
+IJ033,Salt,1.5,tsp,No,
+IJ034,Tomatoes,3,pc,No,Chopped
+IJ034,Celery stalks,2,pc,No,
+IJ034,Zucchini,1,pc,No,Diced
+IJ034,French beans,0.5,cup,No,
+IJ034,Kidney beans,1,cup,No,Cooked
+IJ034,Small pasta,60,g,No,Egg-free
+IJ034,Olive oil,2,tbsp,No,
+IJ034,Bay leaf,1,pc,No,
+IJ034,Dried oregano,1,tsp,No,
+IJ034,Water,5,cup,No,
+IJ034,Salt,1.5,tsp,No,
+IJ034,Basil leaves,8,pc,No,
+IJ035,Bread slices,8,pc,No,"Egg-free, preferably yeast-free"
+IJ035,Tomatoes,4,pc,No,Finely diced
+IJ035,Basil leaves,10,pc,No,
+IJ035,Olive oil,3,tbsp,No,
+IJ035,Lemon juice,1,tsp,No,
+IJ035,Black pepper,0.5,tsp,No,
+IJ035,Salt,0.5,tsp,No,
+IJ036,Fresh mozzarella,250,g,No,Vegetarian rennet
+IJ036,Tomatoes,4,pc,No,Sliced
+IJ036,Basil leaves,20,pc,No,
+IJ036,Olive oil,3,tbsp,No,
+IJ036,Black pepper,0.5,tsp,No,
+IJ036,Salt,0.5,tsp,No,
+IJ037,Tomatoes,8,pc,No,Ripe
+IJ037,Celery stalks,2,pc,No,
+IJ037,Butter,2,tbsp,No,
+IJ037,Bay leaf,1,pc,No,
+IJ037,Basil leaves,10,pc,No,
+IJ037,Sugar,1,tsp,No,
+IJ037,Fresh cream,3,tbsp,No,
+IJ037,Black pepper,0.5,tsp,No,
+IJ037,Salt,1,tsp,No,
+IJ038,Zucchini,2,pc,No,Sliced
+IJ038,Yellow squash,1,pc,No,Sliced
+IJ038,Capsicums,2,pc,No,Diced
+IJ038,Tomatoes,5,pc,No,Chopped
+IJ038,Olive oil,3,tbsp,No,
+IJ038,Dried thyme,1,tsp,No,
+IJ038,Bay leaf,1,pc,No,
+IJ038,Basil leaves,10,pc,No,
+IJ038,Black pepper,0.5,tsp,No,
+IJ038,Salt,1,tsp,No,
+IJ039,Plain flour,1,cup,No,
+IJ039,Milk,1.5,cup,No,
+IJ039,Butter,2,tbsp,No,Melted
+IJ039,Spinach,300,g,No,Chopped
+IJ039,Cheese,100,g,No,Vegetarian rennet
+IJ039,Fresh cream,2,tbsp,No,
+IJ039,Nutmeg,1,pinch,No,
+IJ039,Black pepper,0.5,tsp,No,
+IJ039,Salt,0.75,tsp,No,
+IJ040,Short-grain rice,1.5,cup,No,
+IJ040,Saffron,1,pinch,No,
+IJ040,Tomatoes,3,pc,No,Grated
+IJ040,Capsicums,2,pc,No,"Red and yellow, sliced"
+IJ040,French beans,0.75,cup,No,
+IJ040,Green peas,0.5,cup,No,
+IJ040,Olive oil,3,tbsp,No,
+IJ040,Smoked paprika,1,tsp,No,
+IJ040,Water,3,cup,No,Hot
+IJ040,Salt,1.5,tsp,No,
+IJ040,Lemon,1,pc,No,Wedged
+IJ041,Tomatoes,6,pc,No,Ripe
+IJ041,Cucumber,1,pc,No,Peeled
+IJ041,Capsicum,1,pc,No,
+IJ041,Olive oil,3,tbsp,No,
+IJ041,Lemon juice,2,tbsp,No,
+IJ041,Cumin powder,0.5,tsp,No,
+IJ041,Salt,1,tsp,No,
+IJ041,Mint leaves,8,pc,No,
+IJ042,Bread slices,8,pc,No,Egg-free
+IJ042,Cheddar,200,g,No,Vegetarian rennet
+IJ042,Butter,1,tbsp,No,
+IJ042,Plain flour,1,tbsp,No,
+IJ042,Milk,0.5,cup,No,
+IJ042,Mustard powder,0.5,tsp,No,
+IJ042,Black pepper,0.25,tsp,No,
+IJ043,Green peas,3,cup,No,
+IJ043,Celery stalks,2,pc,No,
+IJ043,Butter,1,tbsp,No,
+IJ043,Mint leaves,10,pc,No,
+IJ043,Water,3,cup,No,
+IJ043,Milk,0.5,cup,No,
+IJ043,Black pepper,0.5,tsp,No,
+IJ043,Salt,1,tsp,No,
+IJ044,Whole wheat tortillas,8,pc,No,Egg-free
+IJ044,Capsicums,2,pc,No,Sliced
+IJ044,Sweet corn,1,cup,No,
+IJ044,Cheese,200,g,No,Vegetarian rennet
+IJ044,Jalapeno,1,pc,No,Fresh
+IJ044,Cumin powder,1,tsp,No,
+IJ044,Paprika,1,tsp,No,
+IJ044,Oil,2,tbsp,No,
+IJ044,Salt,0.5,tsp,No,
+IJ045,Rice,1,cup,No,
+IJ045,Kidney beans,2,cup,No,Cooked
+IJ045,Tomatoes,4,pc,No,
+IJ045,Capsicum,1,pc,No,Diced
+IJ045,Sweet corn,1,cup,No,
+IJ045,Avocado,1,pc,No,Sliced
+IJ045,Green chilli,1,pc,No,
+IJ045,Fresh coriander,3,tbsp,No,
+IJ045,Limes,2,pc,No,
+IJ045,Cumin powder,2,tsp,No,
+IJ045,Paprika,1,tsp,No,
+IJ045,Oil,2,tbsp,No,
+IJ045,Salt,1.5,tsp,No,
+IJ046,Avocados,3,pc,No,Ripe
+IJ046,Tomato,1,pc,No,Deseeded and diced
+IJ046,Green chilli,1,pc,No,
+IJ046,Fresh coriander,3,tbsp,No,
+IJ046,Lime juice,2,tbsp,No,
+IJ046,Cumin powder,0.5,tsp,No,
+IJ046,Salt,0.5,tsp,No,
+IJ047,Fresh coriander with stems,1,cup,No,Roots removed
+IJ047,Green chillies,4,pc,No,
+IJ047,Lemongrass stalk,1,pc,No,Tender part
+IJ047,Kaffir lime leaves,4,pc,No,
+IJ047,Coriander seeds,1,tsp,No,
+IJ047,Cumin seeds,1,tsp,No,
+IJ047,Coconut milk,400,ml,No,
+IJ047,Tofu,200,g,No,Cubed
+IJ047,Zucchini,1,pc,No,
+IJ047,Capsicum,1,pc,No,
+IJ047,Basil leaves,10,pc,No,
+IJ047,Oil,1,tbsp,No,
+IJ047,Jaggery,1,tsp,No,
+IJ047,Salt,1.25,tsp,No,
+IJ048,Noodles,250,g,No,Egg-free
+IJ048,Cabbage,1.5,cup,No,Shredded and washed well
+IJ048,Capsicums,2,pc,No,Sliced
+IJ048,French beans,0.5,cup,No,
+IJ048,Celery stalks,2,pc,No,
+IJ048,Green chillies,3,pc,No,
+IJ048,Oil,3,tbsp,No,
+IJ048,Lemon juice,2,tbsp,No,
+IJ048,Black pepper,1,tsp,No,
+IJ048,Salt,1.25,tsp,No,
+IJ049,Curd,4,cup,No,Hung 4-6 hours in the fridge
+IJ049,Powdered sugar,0.5,cup,No,
+IJ049,Saffron,1,pinch,No,
+IJ049,Milk,1,tbsp,No,Warm
+IJ049,Cardamom powder,0.5,tsp,No,
+IJ049,Pistachios,2,tbsp,No,Sliced
+IJ050,Milk,1,litre,No,
+IJ050,Basmati rice,0.25,cup,No,
+IJ050,Sugar,0.3,cup,No,
+IJ050,Cardamom powder,0.5,tsp,No,
+IJ050,Saffron,1,pinch,No,
+IJ050,Almonds,10,pc,No,Sliced
+IJ050,Raisins,1,tbsp,No,
+IJ050,Ghee,1,tsp,No,
+IJ051,Gram flour,2,cup,No,Coarse
+IJ051,Ghee,0.5,cup,No,
+IJ051,Powdered sugar,0.75,cup,No,
+IJ051,Cardamom powder,0.5,tsp,No,
+IJ051,Almonds,2,tbsp,No,Chopped
+IJ052,Desiccated coconut,2,cup,No,
+IJ052,Condensed milk,0.75,cup,No,
+IJ052,Cardamom powder,0.5,tsp,No,
+IJ052,Ghee,1,tsp,No,
+IJ052,Pistachios,2,tbsp,No,Chopped
+IJ053,Milk,1.5,cup,No,
+IJ053,Fresh cream,1,cup,No,
+IJ053,Sugar,0.25,cup,No,
+IJ053,Agar agar powder,1.5,tsp,No,
+IJ053,Saffron,1,pinch,No,
+IJ053,Vanilla extract,1,tsp,No,Alcohol-free
+IJ054,Dark chocolate,150,g,No,Check it is egg-free
+IJ054,Whipping cream,1,cup,No,Non-gelatine
+IJ054,Milk,2,tbsp,No,
+IJ054,Powdered sugar,2,tbsp,No,
+IJ054,Salt,1,pinch,No,
+IJ055,Apples,4,pc,No,Sliced
+IJ055,Brown sugar,2,tbsp,No,
+IJ055,Cinnamon powder,1,tsp,No,
+IJ055,Lemon juice,1,tbsp,No,
+IJ055,Plain flour,0.75,cup,No,
+IJ055,Rolled oats,0.5,cup,No,
+IJ055,Butter,80,g,No,Cold
+IJ055,Sugar,0.3,cup,No,
+IJ055,Salt,1,pinch,No,
+IJ056,Plain flour,1.5,cup,No,
+IJ056,Sugar,0.75,cup,No,
+IJ056,Curd,0.75,cup,No,
+IJ056,Olive oil,0.5,cup,No,Mild
+IJ056,Baking powder,1,tsp,No,
+IJ056,Baking soda,0.5,tsp,No,
+IJ056,Lemon juice,3,tbsp,No,
+IJ056,Lemon zest,1,tbsp,No,
+IJ056,Salt,1,pinch,No,
+IJ057,Gram flour,0.5,cup,No,
+IJ057,Curd,0.5,cup,No,
+IJ057,Water,1,cup,No,
+IJ057,Turmeric powder,0.5,tsp,Yes,Omit if your household avoids dried rhizomes
+IJ057,Green chillies,2,pc,No,Ground to paste
+IJ057,Salt,0.75,tsp,No,
+IJ057,Oil,1,tbsp,No,
+IJ057,Mustard seeds,1,tsp,No,
+IJ057,Sesame seeds,1,tsp,No,
+IJ057,Curry leaves,10,pc,No,
+IJ057,Fresh coconut,2,tbsp,No,Grated
+IJ057,Fresh coriander,2,tbsp,No,
+IJ058,Paneer,300,g,No,Cubed
+IJ058,Cornflour,3,tbsp,No,
+IJ058,Plain flour,2,tbsp,No,
+IJ058,Capsicums,2,pc,No,Diced
+IJ058,Green chillies,4,pc,No,Slit
+IJ058,Celery stalks,2,pc,No,Chopped
+IJ058,Tomato puree,3,tbsp,No,Plain
+IJ058,Red chilli paste,1,tsp,No,Without garlic or vinegar
+IJ058,Lemon juice,1,tbsp,No,
+IJ058,Sugar,1,tsp,No,
+IJ058,Black pepper,0.5,tsp,No,
+IJ058,Salt,1,tsp,No,
+IJ058,Oil,4,tbsp,No,
+IJ059,Paneer,300,g,No,Cubed
+IJ059,Cornflour,5,tbsp,No,
+IJ059,Capsicums,2,pc,No,Diced
+IJ059,Green chillies,4,pc,No,
+IJ059,Celery stalks,2,pc,No,
+IJ059,Tomato puree,4,tbsp,No,Plain
+IJ059,Red chilli paste,2,tsp,No,Without garlic or vinegar
+IJ059,Water,1.5,cup,No,
+IJ059,Lemon juice,1,tbsp,No,
+IJ059,Sugar,1,tsp,No,
+IJ059,Black pepper,0.5,tsp,No,
+IJ059,Salt,1.25,tsp,No,
+IJ059,Oil,3,tbsp,No,
+IJ060,Rice,1,cup,No,
+IJ060,Curd,2,cup,No,
+IJ060,Milk,0.5,cup,No,
+IJ060,Ghee,1,tbsp,No,
+IJ060,Mustard seeds,1,tsp,No,
+IJ060,Asafoetida,1,pinch,No,
+IJ060,Curry leaves,10,pc,No,
+IJ060,Green chillies,2,pc,No,
+IJ060,Cucumber,1,pc,No,Finely chopped
+IJ060,Pomegranate arils,2,tbsp,Yes,
+IJ060,Salt,1,tsp,No,
+IJ061,Rice,1.5,cup,No,
+IJ061,Tamarind pulp,3,tbsp,No,
+IJ061,Sesame oil,3,tbsp,No,
+IJ061,Mustard seeds,1,tsp,No,
+IJ061,Chana dal,1,tbsp,No,
+IJ061,Urad dal,1,tsp,No,
+IJ061,Peanuts,3,tbsp,No,
+IJ061,Dried red chillies,3,pc,No,
+IJ061,Curry leaves,12,pc,No,
+IJ061,Asafoetida,1,pinch,No,
+IJ061,Fenugreek powder,0.5,tsp,No,
+IJ061,Jaggery,1,tbsp,No,
+IJ061,Salt,1.25,tsp,No,
+IJ062,Fettuccine,300,g,No,Egg-free
+IJ062,Butter,3,tbsp,No,
+IJ062,Fresh cream,1,cup,No,
+IJ062,Hard cheese,80,g,No,Vegetarian rennet
+IJ062,Sweet corn,1,cup,No,
+IJ062,Capsicum,1,pc,No,Diced
+IJ062,Black pepper,0.5,tsp,No,
+IJ062,Nutmeg,1,pinch,No,
+IJ062,Salt,1.25,tsp,No,
+IJ063,Macaroni,250,g,No,Egg-free
+IJ063,Butter,3,tbsp,No,
+IJ063,Plain flour,3,tbsp,No,
+IJ063,Milk,3,cup,No,
+IJ063,Cheddar,200,g,No,Vegetarian rennet
+IJ063,Mustard powder,0.5,tsp,No,
+IJ063,Black pepper,0.5,tsp,No,
+IJ063,Breadcrumbs,4,tbsp,No,Egg-free
+IJ063,Salt,1,tsp,No,
+IJ064,Chickpeas,1.5,cup,No,Cooked
+IJ064,Red capsicums,2,pc,No,
+IJ064,Tahini,0.25,cup,No,
+IJ064,Lemon juice,2,tbsp,No,
+IJ064,Pomegranate molasses,1,tbsp,No,
+IJ064,Cumin powder,0.5,tsp,No,
+IJ064,Olive oil,2,tbsp,No,
+IJ064,Salt,0.75,tsp,No,
+IJ065,White sesame seeds,1,cup,No,Hulled
+IJ065,Olive oil,4,tbsp,No,
+IJ065,Salt,1,pinch,No,
+IJ066,Sweet corn,2,cup,No,
+IJ066,Cornflour,4,tbsp,No,
+IJ066,Rice flour,2,tbsp,No,
+IJ066,Capsicum,1,pc,No,Finely chopped
+IJ066,Green chillies,2,pc,No,
+IJ066,Red chilli powder,1,tsp,No,
+IJ066,Black pepper,0.5,tsp,No,
+IJ066,Chaat masala,1,tsp,No,
+IJ066,Lemon juice,1,tbsp,No,
+IJ066,Salt,0.75,tsp,No,
+IJ066,Oil,250,ml,No,For frying
+IJ067,Baby corn,250,g,No,Halved lengthwise
+IJ067,Cornflour,4,tbsp,No,
+IJ067,Plain flour,2,tbsp,No,
+IJ067,Capsicums,2,pc,No,Sliced
+IJ067,Green chillies,3,pc,No,
+IJ067,Celery stalks,2,pc,No,
+IJ067,Tomato puree,3,tbsp,No,Plain
+IJ067,Red chilli paste,1,tsp,No,Without garlic or vinegar
+IJ067,Lemon juice,1,tbsp,No,
+IJ067,Sugar,1,tsp,No,
+IJ067,Salt,1,tsp,No,
+IJ067,Oil,250,ml,No,For frying
+IJ068,Baby corn,250,g,No,Halved
+IJ068,Gram flour,1,cup,No,
+IJ068,Rice flour,2,tbsp,No,
+IJ068,Red chilli powder,1,tsp,No,
+IJ068,Ajwain,0.5,tsp,No,
+IJ068,Asafoetida,1,pinch,No,
+IJ068,Salt,1,tsp,No,
+IJ068,Oil,250,ml,No,For frying
+IJ069,Quinoa,1,cup,No,Rinsed well
+IJ069,Chickpeas,1.5,cup,No,Cooked
+IJ069,Cucumber,1,pc,No,
+IJ069,Tomatoes,2,pc,No,
+IJ069,Capsicum,1,pc,No,
+IJ069,Avocado,1,pc,No,
+IJ069,Tahini,3,tbsp,No,
+IJ069,Lemon juice,3,tbsp,No,
+IJ069,Olive oil,2,tbsp,No,
+IJ069,Cumin powder,0.5,tsp,No,
+IJ069,Parsley,2,tbsp,No,
+IJ069,Salt,1,tsp,No,
+IJ070,Curd,2,cup,No,Sour
+IJ070,Gram flour,1,cup,No,Part for pakoda and part for kadhi
+IJ070,Water,4,cup,No,
+IJ070,Ghee,2,tbsp,No,
+IJ070,Cumin seeds,1,tsp,No,
+IJ070,Fenugreek seeds,0.5,tsp,No,
+IJ070,Asafoetida,1,pinch,No,
+IJ070,Dried red chillies,2,pc,No,
+IJ070,Red chilli powder,1,tsp,No,
+IJ070,Turmeric powder,0.5,tsp,Yes,Omit if your household avoids dried rhizomes
+IJ070,Ajwain,0.5,tsp,No,
+IJ070,Salt,1.5,tsp,No,
+IJ070,Oil,250,ml,No,For frying
+IJ071,Mustard greens,500,g,No,Washed leaf by leaf
+IJ071,Spinach,200,g,No,
+IJ071,Bathua leaves,100,g,Yes,
+IJ071,Tomatoes,2,pc,No,
+IJ071,Green chillies,3,pc,No,
+IJ071,Maize flour,2,tbsp,No,
+IJ071,Ghee,2,tbsp,No,
+IJ071,Cumin seeds,1,tsp,No,
+IJ071,Asafoetida,1,pinch,No,
+IJ071,Red chilli powder,1,tsp,No,
+IJ071,White butter,2,tbsp,No,
+IJ071,Salt,1.25,tsp,No,
+IJ072,Spinach,750,g,No,Washed well and chopped
+IJ072,Tomatoes,2,pc,No,
+IJ072,Green chillies,2,pc,No,
+IJ072,Maize flour,1,tbsp,No,
+IJ072,Ghee,2,tbsp,No,
+IJ072,Cumin seeds,1,tsp,No,
+IJ072,Asafoetida,1,pinch,No,
+IJ072,Coriander powder,1,tsp,No,
+IJ072,Garam masala,0.5,tsp,No,
+IJ072,Salt,1,tsp,No,
