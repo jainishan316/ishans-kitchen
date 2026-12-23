@@ -3,14 +3,14 @@
 .loader{border:1px dashed #9fc2a9;background:#f3f9f2}.loader.ready{border-style:solid}.loader input{margin-top:8px;max-width:100%}.badge{display:inline-block;background:#fff1d6;color:#805c25;border-radius:8px;padding:2px 8px;font-size:12px}.detail ul{margin:7px 0;padding-left:22px}[hidden]{display:none!important}
 .group{margin-top:14px;padding-top:12px;border-top:1px solid #e6e8df}.group:first-child{margin-top:0}.grouphead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.grouphead h4{margin:0;font-size:14px}.all{border:0;background:none;color:#246747;font-size:13px;font-weight:700;padding:4px}</style></head><body><main class="wrap"><div class="brand">🌿 <span>Ishan's</span> Kitchen</div><div class="progress" aria-label="Page progress"><b class="on"></b><b></b><b></b><b></b></div>
 <section class="page active" id="p1"><div class="hero"><div class="copy"><div class="eyebrow">Your kitchen companion</div><h1>Aaj kya<br>banayein?</h1><p>Discover thoughtful, Jain-friendly recipes using ingredients you already have. Simple food decisions for everyday cooking.</p><button class="btn" type="button" data-page="2">Find today's meal →</button></div><div class="art" aria-hidden="true">🥘</div></div></section>
-<section class="page" id="p2"><div class="eyebrow">Your preferences</div><h2>Tell us about your kitchen</h2><p>Choose your meal, food rules, cuisine and ingredients.</p><div class="grid"><div class="card"><h3>Dietary restrictions</h3><div class="checks"><label class="chip"><input type="checkbox" id="onion" checked>No onion or garlic</label><label class="chip"><input type="checkbox" id="root" checked>No root vegetables</label><label class="chip"><input type="checkbox" id="dairy">No dairy</label></div><p class="small" style="margin-top:13px">Choose what applies to you.</p></div><div class="card"><h3>Meal type</h3><p class="small">Pick one or more. Leave empty for all.</p><div id="meals" class="checks" role="group" aria-label="Meal type"></div><label class="field" for="time">Cooking time</label><select id="time"><option value="0" selected>Any time</option><option value="20">Up to 20 minutes</option><option value="30">Up to 30 minutes</option><option value="45">Up to 45 minutes</option><option value="60">Up to 60 minutes</option></select></div></div><div class="card"><h3>Cuisine preferences</h3><p class="small">Pick one or more. Leave empty for all.</p><div id="cuisines"></div></div><div class="card"><h3>Ingredients available at home</h3><p>Optional. Recipes using more of your ingredients are listed first. Basic spices, oil and salt need not be added.</p><div id="common"></div><div class="inputline"><input id="custom" type="text" placeholder="Add another ingredient" aria-label="Ingredient name"><button class="btn secondary" type="button" id="add">+ Add</button></div><div id="tags" class="chips" style="margin-top:15px" aria-live="polite"></div><label class="chip" style="margin-top:12px"><input type="checkbox" id="only">Only show recipes using my ingredients</label><div id="error" class="error" role="alert"></div></div><div class="actions"><button class="btn ghost" data-page="1" type="button">← Back</button><button class="btn" id="next" type="button">Suggest recipes →</button></div></section>
+<section class="page" id="p2"><div class="eyebrow">Your preferences</div><h2>Tell us about your kitchen</h2><p>Choose your meal, food rules, cuisine and ingredients.</p><p><button class="btn ghost" type="button" id="reset">↺ Reset filters</button></p><div class="grid"><div class="card"><h3>Dietary restrictions</h3><div class="checks"><label class="chip"><input type="checkbox" id="onion">No onion or garlic</label><label class="chip"><input type="checkbox" id="root">No root vegetables</label><label class="chip"><input type="checkbox" id="dairy">No dairy</label></div><p class="small" style="margin-top:13px">Choose what applies to you.</p></div><div class="card"><h3>Meal type</h3><p class="small">Pick one or more. Leave empty for all.</p><div id="meals" class="checks" role="group" aria-label="Meal type"></div><label class="field" for="time">Cooking time</label><select id="time"><option value="0" selected>Any time</option><option value="20">Up to 20 minutes</option><option value="30">Up to 30 minutes</option><option value="45">Up to 45 minutes</option><option value="60">Up to 60 minutes</option></select></div></div><div class="card"><h3>Cuisine preferences</h3><p class="small">Pick one or more. Leave empty for all.</p><div id="cuisines"></div></div><div class="card"><h3>Ingredients available at home</h3><p>Optional. Recipes using more of your ingredients are listed first. Basic spices, oil and salt need not be added.</p><div id="common"></div><div class="inputline"><input id="custom" type="text" placeholder="Add another ingredient" aria-label="Ingredient name"><button class="btn secondary" type="button" id="add">+ Add</button></div><div id="tags" class="chips" style="margin-top:15px" aria-live="polite"></div><label class="chip" style="margin-top:12px"><input type="checkbox" id="only">Only show recipes using my ingredients</label><div id="error" class="error" role="alert"></div></div><div class="actions"><button class="btn ghost" data-page="1" type="button">← Back</button><button class="btn" id="next" type="button">Suggest recipes →</button></div></section>
 <section class="page" id="p3"><div class="eyebrow">Meal ideas</div><h2 id="heading">Your recipes</h2><p id="summary"></p><div class="recipes" id="recipes"></div><div class="actions"><button class="btn ghost" data-page="2" type="button">← Change preferences</button><button class="btn" data-page="4" type="button">Give feedback →</button></div></section>
 <section class="page" id="p4"><div class="eyebrow">Your feedback</div><h2>How was the experience?</h2><p>Your feedback will help shape Ishan's Kitchen.</p><div class="card" style="max-width:730px"><h3>Were the recipe ideas useful?</h3><div class="rating"><button type="button" data-rate="Loved it">😍 Loved it</button><button type="button" data-rate="Somewhat useful">🙂 Somewhat</button><button type="button" data-rate="Not useful">😕 Not useful</button></div><label class="field" for="comments">What should we improve?</label><textarea id="comments" rows="4" placeholder="Share your suggestions..."></textarea><div id="ratingError" class="error" role="alert"></div><button id="submit" class="btn" type="button">Submit feedback</button><div class="success" id="success" role="status">Thank you! Feedback has been saved in this browser for now.</div></div><div class="actions"><button class="btn ghost" data-page="3" type="button">← Back</button><button class="btn secondary" data-page="1" type="button">Start again</button></div></section>
 </main><script>
 const $=id=>document.getElementById(id);
 const PANTRY={'Vegetables':['Tomatoes','Capsicum','Green peas','Spinach','Cucumber','Sweet corn','French beans','Zucchini','Baby corn','Raw bananas','Fenugreek leaves'],
   'Dairy':['Paneer','Curd','Milk','Cream','Cheese'],
-  'Grains and flours':['Rice','Whole wheat flour','Besan','Semolina','Pasta','Bread'],
+  'Grains and flours':['Rice','Whole wheat flour','Besan','Semolina','Poha','Oats','Pasta','Bread'],
   'Pulses and nuts':['Chickpeas','Moong dal','Toor dal','Kidney beans','Peanuts','Cashews']};
 const common=Object.values(PANTRY).flat();
 const CUISINES={'Indian':['North Indian','Punjabi','Rajasthani','Gujarati','Maharashtrian','South Indian','Indian'],
@@ -49,7 +49,7 @@ function build(texts){
   need(S,['recipeid','stepno','instruction'],'steps.csv');
   const group=rows=>rows.reduce((m,r)=>(m.set(r.recipeid,[...(m.get(r.recipeid)||[]),r]),m),new Map());
   const gi=group(I),gs=group(S);
-  return R.filter(r=>r.recipeid&&r.recipename).map(r=>({id:r.recipeid,name:r.recipename,cuisine:r.cuisine,meal:r.mealtype,mins:Number(r.cookingtimemin)||0,servings:r.servings,desc:r.description||'',
+  return R.filter(r=>r.recipeid&&r.recipename).map(r=>({id:r.recipeid,name:r.recipename,cuisine:r.cuisine,meals:r.mealtype.split(';').map(s=>s.trim()).filter(Boolean),mins:Number(r.cookingtimemin)||0,servings:r.servings,desc:r.description||'',
     noOnion:/^yes$/i.test(r.nooniongarlic),noRoot:/^yes$/i.test(r.norootveg),dairy:!/^no$/i.test(r.containsdairy),status:r.reviewstatus||'',
     ingredients:gi.get(r.recipeid)||[],steps:(gs.get(r.recipeid)||[]).sort((a,b)=>a.stepno-b.stepno).map(s=>s.instruction)}));
 }
@@ -57,7 +57,7 @@ const chip=(v,attr,on)=>`<label class="chip"><input type="checkbox" ${attr} valu
 const picked=attr=>[...document.querySelectorAll(`[${attr}]:checked`)].map(e=>e.value);
 function renderFilters(){
   const uniq=a=>[...new Set(a.filter(Boolean))];
-  const meals=uniq([...MEALS,...recipes.map(r=>r.meal)]);
+  const meals=uniq([...MEALS,...recipes.flatMap(r=>r.meals)]);
   $('meals').innerHTML=meals.map(m=>chip(m,'data-meal',(prefs.meals||[]).includes(m))).join('');
   const all=uniq(recipes.map(r=>r.cuisine)),known=Object.values(CUISINES).flat();
   const groups=Object.entries({...CUISINES,'Other':all.filter(c=>!known.includes(c)).sort()}).map(([g,l])=>[g,l.filter(c=>all.includes(c))]).filter(([,l])=>l.length);
@@ -77,7 +77,7 @@ async function autoLoad(){
 }
 
 /* ---------- Preferences ---------- */
-function save(){prefs={selected:[...selected],onion:$('onion').checked,root:$('root').checked,dairy:$('dairy').checked,only:$('only').checked,meals:picked('data-meal'),cuisines:picked('data-cuisine'),time:$('time').value};store('ik_prefs',prefs)}
+function save(){prefs={selected:[...selected],onion:$('onion').checked,root:$('root').checked,dairy:$('dairy').checked,only:$('only').checked,meals:picked('data-meal'),cuisines:picked('data-cuisine'),time:$('time').value};store('ik_prefs2',prefs)}
 function renderInputs(){
   $('common').innerHTML=Object.entries(PANTRY).map(([g,l])=>`<div class="group"><div class="grouphead"><h4>${g}</h4></div><div class="checks">${l.map(i=>`<label class="chip"><input type="checkbox" data-ing="${safe(i)}" ${selected.has(i)?'checked':''}>${safe(i)}</label>`).join('')}</div></div>`).join('');
   $('tags').innerHTML=[...selected].filter(i=>!common.includes(i)).map(i=>`<button class="tag" type="button" data-remove="${safe(i)}">${safe(i)} ×</button>`).join('');
@@ -94,7 +94,7 @@ function have(ing){const n=norm(ing);return [...selected].some(s=>{const k=norm(
   return n===t||(n.endsWith(' '+t)&&!(t==='milk'&&/coconut|condensed/.test(n)))})})}
 function matches(){
   const meals=picked('data-meal'),cuis=picked('data-cuisine'),time=Number($('time').value);
-  return recipes.filter(r=>(!meals.length||meals.includes(r.meal))&&(!cuis.length||cuis.includes(r.cuisine))&&(!time||r.mins<=time)
+  return recipes.filter(r=>(!meals.length||r.meals.some(m=>meals.includes(m)))&&(!cuis.length||cuis.includes(r.cuisine))&&(!time||r.mins<=time)
       &&(!$('onion').checked||r.noOnion)&&(!$('root').checked||r.noRoot)&&(!$('dairy').checked||!r.dairy))
     .map(r=>({...r,found:r.ingredients.filter(i=>have(i.ingredient)).length}))
     .filter(r=>!($('only').checked&&selected.size)||r.found)
@@ -105,8 +105,8 @@ function renderRecipes(){
   const list=matches();
   $('heading').textContent=`${list.length} ${list.length===1?'recipe':'recipes'} for you`;
   $('summary').textContent=[picked('data-meal').join(', ')||'All meals',picked('data-cuisine').join(', ')||'All cuisines',$('time').selectedOptions[0].text].join(' · ')+(selected.size?' · ✓ marks ingredients you have':'');
-  $('recipes').innerHTML=list.length?list.map((r,i)=>`<article class="recipe"><div class="foodart" aria-hidden="true">${ICONS[r.meal.toLowerCase()]||'🍽️'}</div><div class="body">
-<div class="meta">${safe(r.meal)} · ${safe(r.cuisine)} · ${r.mins} min${r.servings?' · Serves '+safe(r.servings):''}</div><h3>${safe(r.name)}</h3><p class="desc">${safe(r.desc)}</p>
+  $('recipes').innerHTML=list.length?list.map((r,i)=>`<article class="recipe"><div class="foodart" aria-hidden="true">${ICONS[(r.meals[0]||'').toLowerCase()]||'🍽️'}</div><div class="body">
+<div class="meta">${safe(r.meals.join(' / '))} · ${safe(r.cuisine)} · ${r.mins} min${r.servings?' · Serves '+safe(r.servings):''}</div><h3>${safe(r.name)}</h3><p class="desc">${safe(r.desc)}</p>
 ${/^(reviewed|published)$/i.test(r.status)?'':'<p><span class="badge">Draft – not yet kitchen-tested</span></p>'}
 ${selected.size?`<p class="small"><strong>${r.found}/${r.ingredients.length}</strong> ingredients on hand</p>`:''}
 <button class="btn secondary" type="button" data-detail="${i}" aria-expanded="false">View recipe ↓</button><div class="detail" id="detail-${i}"><strong>Ingredients:</strong><ul>${r.ingredients.map(line).join('')}</ul><strong>Steps:</strong><ol>${r.steps.map(s=>`<li>${safe(s)}</li>`).join('')}</ol></div></div></article>`).join('')
@@ -117,6 +117,11 @@ function show(n){document.querySelectorAll('.page').forEach((el,i)=>el.classList
 
 /* ---------- Events ---------- */
 $('add').addEventListener('click',add);
+$('reset').addEventListener('click',()=>{
+  document.querySelectorAll('#p2 input[type=checkbox]').forEach(x=>x.checked=false);
+  $('time').value='0';$('custom').value='';selected.clear();$('error').textContent=loadError;
+  renderInputs();labels();save();
+});
 $('custom').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();add()}});
 ['onion','root','dairy','only','time'].forEach(k=>$(k).addEventListener('change',save));
 document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>{const n=Number(b.dataset.page);if(n===3&&!recipes.length){show(2);$('error').textContent=loadError||'Recipes are still loading.';return}show(n)}));
@@ -124,7 +129,7 @@ $('next').addEventListener('click',()=>{if(!recipes.length){$('error').textConte
 document.querySelectorAll('[data-rate]').forEach(b=>b.addEventListener('click',()=>{rating=b.dataset.rate;document.querySelectorAll('[data-rate]').forEach(x=>x.classList.toggle('sel',x===b));$('ratingError').textContent=''}));
 $('submit').addEventListener('click',()=>{if(!rating){$('ratingError').textContent='Please select a rating.';return}store('ik_feedback',{rating,comments:$('comments').value.slice(0,2000),date:new Date().toISOString()});$('success').style.display='block'});
 
-prefs=read('ik_prefs')||{};
+prefs=read('ik_prefs2')||{};
 if(Array.isArray(prefs.selected))selected=new Set(prefs.selected.filter(v=>typeof v==='string').slice(0,80));
 for(const k of ['onion','root','dairy','only'])if(typeof prefs[k]==='boolean')$(k).checked=prefs[k];
 if(prefs.time)$('time').value=prefs.time;
